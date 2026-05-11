@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Baru - Marketplace terpercaya untuk semua kebutuhan Anda" />
+  <title>Baru - Marketplace Online Terpercaya</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Download aplikasi Baru &bull; Gratis ongkir untuk pengguna baru</span>
+      <div class="topbar-links">
+        <a href="#">Tentang Kami</a>
+        <a href="#">Mitra Penjual</a>
+        <a href="#">Bantuan</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">B</span>
+        <span class="logo-text">Baru</span>
+      </a>
+
+      <form class="search" role="search" onsubmit="event.preventDefault()">
+        <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M21 21l-4.35-4.35M11 19a8 8 0 1 1 0-16 8 8 0 0 1 0 16z"/>
+        </svg>
+        <input type="text" placeholder="Cari produk, brand, atau toko..." aria-label="Cari produk" />
+        <button type="submit">Cari</button>
+      </form>
+
+      <nav class="nav-actions" aria-label="Aksi pengguna">
+        <button class="icon-btn" aria-label="Keranjang">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l2.4 12.3a2 2 0 0 0 2 1.7h8.2a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="20" r="1.5" fill="currentColor"/><circle cx="18" cy="20" r="1.5" fill="currentColor"/></svg>
+          <span class="badge">3</span>
+        </button>
+        <button class="icon-btn" aria-label="Notifikasi">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M18 16v-5a6 6 0 1 0-12 0v5l-2 2h16l-2-2zM10 20a2 2 0 0 0 4 0"/></svg>
+        </button>
+        <a href="#" class="btn btn-outline">Masuk</a>
+        <a href="#" class="btn btn-primary">Daftar</a>
+      </nav>
+    </div>
+
+    <!-- Secondary nav: categories -->
+    <div class="subnav">
+      <div class="container subnav-inner">
+        <button class="cat-btn" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          Semua Kategori
+        </button>
+        <a href="#">Flash Sale</a>
+        <a href="#">Promo</a>
+        <a href="#">Elektronik</a>
+        <a href="#">Fashion</a>
+        <a href="#">Rumah Tangga</a>
+        <a href="#">Kecantikan</a>
+        <a href="#">Olahraga</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-main">
+        <div class="hero-slide">
+          <div class="hero-copy">
+            <span class="eyebrow">Koleksi Spesial</span>
+            <h1>Belanja Lebih Hemat, Hidup Lebih Berwarna</h1>
+            <p>Diskon hingga <strong>70%</strong> untuk ribuan produk pilihan. Gratis ongkir &amp; cashback setiap hari.</p>
+            <div class="hero-cta">
+              <a href="#produk" class="btn btn-primary btn-lg">Belanja Sekarang</a>
+              <a href="#" class="btn btn-ghost btn-lg">Lihat Promo</a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="hero-card card-a">
+              <div class="hero-card-emoji">🎧</div>
+              <div>
+                <div class="hero-card-title">Headphone Pro</div>
+                <div class="hero-card-price">Rp 499.000</div>
+              </div>
+            </div>
+            <div class="hero-card card-b">
+              <div class="hero-card-emoji">👟</div>
+              <div>
+                <div class="hero-card-title">Sneakers Urban</div>
+                <div class="hero-card-price">Rp 329.000</div>
+              </div>
+            </div>
+            <div class="hero-card card-c">
+              <div class="hero-card-emoji">📱</div>
+              <div>
+                <div class="hero-card-title">Smartphone X</div>
+                <div class="hero-card-price">Rp 3.999.000</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-side">
+        <div class="promo-card promo-orange">
+          <div>
+            <div class="promo-tag">Voucher Baru</div>
+            <div class="promo-title">Cashback 50%</div>
+            <div class="promo-sub">Min. belanja Rp 50rb</div>
+          </div>
+          <span class="promo-emoji">🎁</span>
+        </div>
+        <div class="promo-card promo-blue">
+          <div>
+            <div class="promo-tag">Gratis Ongkir</div>
+            <div class="promo-title">Seluruh Indonesia</div>
+            <div class="promo-sub">Tanpa min. belanja</div>
+          </div>
+          <span class="promo-emoji">🚚</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Service highlights -->
+    <section class="container services">
+      <div class="service">
+        <div class="service-icon">🚚</div>
+        <div>
+          <div class="service-title">Gratis Ongkir</div>
+          <div class="service-sub">Untuk semua produk</div>
+        </div>
+      </div>
+      <div class="service">
+        <div class="service-icon">🔒</div>
+        <div>
+          <div class="service-title">Transaksi Aman</div>
+          <div class="service-sub">Dijamin 100%</div>
+        </div>
+      </div>
+      <div class="service">
+        <div class="service-icon">↩️</div>
+        <div>
+          <div class="service-title">Mudah Dikembalikan</div>
+          <div class="service-sub">Garansi 7 hari</div>
+        </div>
+      </div>
+      <div class="service">
+        <div class="service-icon">🎧</div>
+        <div>
+          <div class="service-title">Layanan 24/7</div>
+          <div class="service-sub">Siap membantu</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="container section">
+      <div class="section-head">
+        <h2>Kategori Populer</h2>
+        <a href="#" class="link">Lihat semua →</a>
+      </div>
+      <div class="categories">
+        <a href="#" class="category"><span class="cat-emoji">📱</span><span>Elektronik</span></a>
+        <a href="#" class="category"><span class="cat-emoji">👕</span><span>Fashion Pria</span></a>
+        <a href="#" class="category"><span class="cat-emoji">👗</span><span>Fashion Wanita</span></a>
+        <a href="#" class="category"><span class="cat-emoji">💄</span><span>Kecantikan</span></a>
+        <a href="#" class="category"><span class="cat-emoji">🏠</span><span>Rumah Tangga</span></a>
+        <a href="#" class="category"><span class="cat-emoji">⚽</span><span>Olahraga</span></a>
+        <a href="#" class="category"><span class="cat-emoji">📚</span><span>Buku</span></a>
+        <a href="#" class="category"><span class="cat-emoji">🎮</span><span>Gaming</span></a>
+        <a href="#" class="category"><span class="cat-emoji">🍔</span><span>Makanan</span></a>
+        <a href="#" class="category"><span class="cat-emoji">🧸</span><span>Mainan</span></a>
+        <a href="#" class="category"><span class="cat-emoji">🚗</span><span>Otomotif</span></a>
+        <a href="#" class="category"><span class="cat-emoji">🎁</span><span>Hadiah</span></a>
+      </div>
+    </section>
+
+    <!-- Flash Sale -->
+    <section class="container section">
+      <div class="flash-head">
+        <div class="flash-title">
+          <span class="flash-logo">⚡ Flash Sale</span>
+          <span class="flash-sub">Berakhir dalam</span>
+          <div class="countdown" aria-live="polite">
+            <span id="cd-h">02</span>
+            <em>:</em>
+            <span id="cd-m">45</span>
+            <em>:</em>
+            <span id="cd-s">10</span>
+          </div>
+        </div>
+        <a href="#" class="link">Lihat semua →</a>
+      </div>
+
+      <div class="products" id="flash-products">
+        <!-- cards injected by JS, fallback below -->
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="produk" class="container section">
+      <div class="section-head">
+        <h2>Rekomendasi Untukmu</h2>
+        <div class="filters" role="tablist">
+          <button class="chip active" data-filter="all">Semua</button>
+          <button class="chip" data-filter="elektronik">Elektronik</button>
+          <button class="chip" data-filter="fashion">Fashion</button>
+          <button class="chip" data-filter="rumah">Rumah</button>
+          <button class="chip" data-filter="kecantikan">Kecantikan</button>
+        </div>
+      </div>
+
+      <div class="products" id="reco-products"></div>
+
+      <div class="load-more">
+        <button class="btn btn-outline btn-lg">Muat Lebih Banyak</button>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="container section">
+      <div class="newsletter">
+        <div>
+          <h2>Jangan Lewatkan Promo Terbaik</h2>
+          <p>Berlangganan newsletter kami dan dapatkan voucher eksklusif langsung ke email Anda.</p>
+        </div>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); this.querySelector('input').value=''; alert('Terima kasih sudah berlangganan!')">
+          <input type="email" placeholder="Masukkan email Anda" required aria-label="Email" />
+          <button type="submit" class="btn btn-primary">Berlangganan</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo logo-footer">
+          <span class="logo-mark">B</span>
+          <span class="logo-text">Baru</span>
+        </a>
+        <p class="footer-about">Marketplace terpercaya dengan jutaan produk pilihan dari penjual terbaik di seluruh Indonesia.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="Twitter">x</a>
+          <a href="#" aria-label="YouTube">yt</a>
+        </div>
+      </div>
+      <div>
+        <h4>Tentang Baru</h4>
+        <ul>
+          <li><a href="#">Tentang Kami</a></li>
+          <li><a href="#">Karir</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Layanan Pelanggan</h4>
+        <ul>
+          <li><a href="#">Pusat Bantuan</a></li>
+          <li><a href="#">Cara Belanja</a></li>
+          <li><a href="#">Pengembalian</a></li>
+          <li><a href="#">Kebijakan Privasi</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Metode Pembayaran</h4>
+        <div class="payments">
+          <span>VISA</span><span>MC</span><span>BCA</span><span>BNI</span><span>Mandiri</span><span>OVO</span><span>GoPay</span><span>Dana</span>
+        </div>
+        <h4 style="margin-top:18px">Download Aplikasi</h4>
+        <div class="apps">
+          <a href="#">📱 App Store</a>
+          <a href="#">▶ Google Play</a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright container">
+      &copy; 2026 Baru Marketplace. Seluruh hak cipta dilindungi.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
