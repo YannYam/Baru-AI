@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PHP Fundamental - Presentasi Pembelajaran</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar"><div class="progress-fill" id="progress"></div></div>
+
+  <!-- Slide counter -->
+  <div class="slide-counter">
+    <span id="current">1</span> / <span id="total">17</span>
+  </div>
+
+  <main class="deck" id="deck">
+
+    <!-- ============ SLIDE 1: COVER ============ -->
+    <section class="slide slide-cover active" data-slide="1">
+      <div class="cover-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+      <div class="cover-content">
+        <div class="cover-badge">
+          <span class="badge-dot"></span>
+          MATERI PEMBELAJARAN • 1 PERTEMUAN
+        </div>
+        <h1 class="cover-title">
+          <span class="php-logo">PHP</span>
+          <span class="cover-sub-title">Fundamental Pemrograman Web</span>
+        </h1>
+        <p class="cover-desc">
+          Pengenalan script PHP, variable, tipe data, operator, array, dan function
+          dengan metode <strong>Materi + Praktek</strong>.
+        </p>
+        <div class="cover-meta">
+          <div class="meta-item">
+            <div class="meta-label">Metode</div>
+            <div class="meta-value">Materi &amp; Praktek</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Durasi</div>
+            <div class="meta-value">1 × Pertemuan</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Output</div>
+            <div class="meta-value">Function Validasi Email</div>
+          </div>
+        </div>
+        <div class="cover-hint">Tekan <kbd>→</kbd> untuk memulai</div>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 2: AGENDA ============ -->
+    <section class="slide" data-slide="2">
+      <div class="slide-header">
+        <span class="slide-tag">01 • Pembukaan</span>
+        <h2>Agenda &amp; Tujuan Pembelajaran</h2>
+      </div>
+      <div class="agenda-grid">
+        <div class="agenda-item">
+          <div class="agenda-num">1</div>
+          <div>
+            <div class="agenda-title">Aturan Penulisan Script PHP</div>
+            <div class="agenda-sub">Syntax dasar, tag, dan konvensi</div>
+          </div>
+        </div>
+        <div class="agenda-item">
+          <div class="agenda-num">2</div>
+          <div>
+            <div class="agenda-title">Menjalankan File PHP</div>
+            <div class="agenda-sub">Setup server lokal &amp; eksekusi</div>
+          </div>
+        </div>
+        <div class="agenda-item">
+          <div class="agenda-num">3</div>
+          <div>
+            <div class="agenda-title">Komentar, Variable, Tipe Data</div>
+            <div class="agenda-sub">Blok dasar program PHP</div>
+          </div>
+        </div>
+        <div class="agenda-item">
+          <div class="agenda-num">4</div>
+          <div>
+            <div class="agenda-title">Operator &amp; Array</div>
+            <div class="agenda-sub">Manipulasi data</div>
+          </div>
+        </div>
+        <div class="agenda-item">
+          <div class="agenda-num">5</div>
+          <div>
+            <div class="agenda-title">Script HTML + PHP</div>
+            <div class="agenda-sub">Menggabungkan PHP ke halaman web</div>
+          </div>
+        </div>
+        <div class="agenda-item highlight">
+          <div class="agenda-num">6</div>
+          <div>
+            <div class="agenda-title">Function</div>
+            <div class="agenda-sub">Menuju tugas: validasi email</div>
+          </div>
+        </div>
+      </div>
+      <div class="target-box">
+        <div class="target-icon">🎯</div>
+        <div>
+          <div class="target-label">TARGET AKHIR PERTEMUAN</div>
+          <div class="target-text">Peserta <strong>mampu membuat function</strong> untuk melakukan <strong>validasi email</strong> menggunakan PHP.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 3: APA ITU PHP ============ -->
+    <section class="slide" data-slide="3">
+      <div class="slide-header">
+        <span class="slide-tag">02 • Pengenalan</span>
+        <h2>Apa itu PHP?</h2>
+      </div>
+      <div class="two-col">
+        <div>
+          <p class="lead">
+            <strong>PHP</strong> (<em>Hypertext Preprocessor</em>) adalah bahasa pemrograman
+            <strong>server-side</strong> yang dipakai untuk membuat <strong>web dinamis</strong>.
+          </p>
+          <ul class="feature-list">
+            <li><span>✓</span> Berjalan di <b>server</b>, bukan di browser</li>
+            <li><span>✓</span> Bisa disisipkan langsung ke dalam HTML</li>
+            <li><span>✓</span> Open source &amp; gratis</li>
+            <li><span>✓</span> Didukung hampir semua web hosting</li>
+            <li><span>✓</span> Digunakan oleh Facebook, Wikipedia, WordPress</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <div class="info-card-title">Alur Kerja PHP</div>
+          <div class="flow">
+            <div class="flow-step">
+              <div class="flow-icon">👤</div>
+              <div class="flow-label">User buka browser</div>
+            </div>
+            <div class="flow-arrow">↓</div>
+            <div class="flow-step">
+              <div class="flow-icon">🌐</div>
+              <div class="flow-label">Request ke Server</div>
+            </div>
+            <div class="flow-arrow">↓</div>
+            <div class="flow-step highlight-flow">
+              <div class="flow-icon">⚙️</div>
+              <div class="flow-label">PHP diproses di Server</div>
+            </div>
+            <div class="flow-arrow">↓</div>
+            <div class="flow-step">
+              <div class="flow-icon">📄</div>
+              <div class="flow-label">HTML dikirim ke Browser</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 4: ATURAN PENULISAN ============ -->
+    <section class="slide" data-slide="4">
+      <div class="slide-header">
+        <span class="slide-tag">03 • Syntax Dasar</span>
+        <h2>Aturan Penulisan Script PHP</h2>
+      </div>
+      <div class="two-col">
+        <div>
+          <ul class="rule-list">
+            <li>
+              <b>Tag pembuka &amp; penutup</b>
+              <code>&lt;?php ... ?&gt;</code>
+            </li>
+            <li>
+              <b>Ekstensi file</b>
+              File harus berakhiran <code>.php</code>
+            </li>
+            <li>
+              <b>Setiap statement diakhiri</b> dengan titik koma <code>;</code>
+            </li>
+            <li>
+              <b>Case sensitive</b> untuk variable
+              <small>(<code>$Nama</code> ≠ <code>$nama</code>)</small>
+            </li>
+            <li>
+              <b>Tidak case sensitive</b> untuk keyword &amp; function
+              <small>(<code>echo</code> = <code>ECHO</code>)</small>
+            </li>
+          </ul>
+        </div>
+        <div class="code-card">
+          <div class="code-head">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="code-file">hello.php</span>
+          </div>
+<pre><code><span class="c-tag">&lt;?php</span>
+  <span class="c-cmt">// Ini komentar</span>
+  <span class="c-key">echo</span> <span class="c-str">"Halo, Dunia!"</span>;
+
+  <span class="c-var">$nama</span> = <span class="c-str">"Budi"</span>;
+  <span class="c-key">echo</span> <span class="c-str">"Nama saya </span><span class="c-var">$nama</span><span class="c-str">"</span>;
+<span class="c-tag">?&gt;</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 5: MENJALANKAN FILE PHP ============ -->
+    <section class="slide" data-slide="5">
+      <div class="slide-header">
+        <span class="slide-tag">04 • Eksekusi</span>
+        <h2>Menjalankan File PHP</h2>
+      </div>
+      <p class="lead">PHP butuh <strong>web server</strong>. Kita pakai <strong>XAMPP</strong> (atau Laragon) untuk simulasi server di laptop sendiri.</p>
+      <div class="steps">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <div class="step-title">Install XAMPP</div>
+          <div class="step-desc">Download dari <code>apachefriends.org</code></div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <div class="step-title">Jalankan Apache</div>
+          <div class="step-desc">Buka XAMPP Control Panel → <b>Start</b> Apache</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <div class="step-title">Simpan di htdocs</div>
+          <div class="step-desc">Path: <code>C:\xampp\htdocs\latihan\</code></div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <div class="step-title">Akses via Browser</div>
+          <div class="step-desc">Buka <code>http://localhost/latihan/hello.php</code></div>
+        </div>
+      </div>
+      <div class="tip-box">
+        <span class="tip-icon">💡</span>
+        <div><b>Tips:</b> Kalau muncul kode mentah <code>&lt;?php ... ?&gt;</code> di browser, berarti Apache belum jalan atau file dibuka langsung (bukan via <code>localhost</code>).</div>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 6: KOMENTAR ============ -->
+    <section class="slide" data-slide="6">
+      <div class="slide-header">
+        <span class="slide-tag">05 • Komentar</span>
+        <h2>Komentar dalam PHP</h2>
+      </div>
+      <p class="lead">Komentar tidak dieksekusi. Berguna untuk <strong>menjelaskan kode</strong> ke diri sendiri &amp; tim.</p>
+      <div class="three-col">
+        <div class="type-card">
+          <div class="type-tag">Satu Baris</div>
+          <pre><code><span class="c-cmt">// ini komentar</span>
+<span class="c-cmt"># ini juga komentar</span></code></pre>
+        </div>
+        <div class="type-card">
+          <div class="type-tag">Banyak Baris</div>
+          <pre><code><span class="c-cmt">/*
+  Komentar
+  banyak baris
+  bisa di sini
+*/</span></code></pre>
+        </div>
+        <div class="type-card">
+          <div class="type-tag">Dokumentasi</div>
+          <pre><code><span class="c-cmt">/**
+ * Menghitung luas
+ * @param int $p
+ * @return int
+ */</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 7: VARIABLE ============ -->
+    <section class="slide" data-slide="7">
+      <div class="slide-header">
+        <span class="slide-tag">06 • Variable</span>
+        <h2>Variable di PHP</h2>
+      </div>
+      <div class="two-col">
+        <div>
+          <p class="lead"><b>Variable</b> adalah "wadah" untuk menyimpan data.</p>
+          <ul class="rule-list">
+            <li><b>Selalu diawali</b> dengan tanda <code>$</code></li>
+            <li><b>Huruf pertama</b> harus huruf atau underscore <code>_</code></li>
+            <li><b>Tidak boleh</b> diawali angka</li>
+            <li><b>Case sensitive</b> — <code>$Umur</code> berbeda dengan <code>$umur</code></li>
+            <li><b>Dynamic typing</b> — tipe otomatis menyesuaikan isi</li>
+          </ul>
+        </div>
+        <div class="code-card">
+          <div class="code-head">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="code-file">variable.php</span>
+          </div>
+<pre><code><span class="c-cmt">// ✅ Benar</span>
+<span class="c-var">$nama</span>      = <span class="c-str">"Sari"</span>;
+<span class="c-var">$umur</span>      = <span class="c-num">21</span>;
+<span class="c-var">$_aktif</span>   = <span class="c-key">true</span>;
+<span class="c-var">$harga1</span>    = <span class="c-num">15000</span>;
+
+<span class="c-cmt">// ❌ Salah</span>
+<span class="c-cmt">// $1nama = "Sari"; (diawali angka)</span>
+<span class="c-cmt">// $nama-lengkap = "x"; (ada tanda -)</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 8: TIPE DATA ============ -->
+    <section class="slide" data-slide="8">
+      <div class="slide-header">
+        <span class="slide-tag">07 • Tipe Data</span>
+        <h2>Tipe Data PHP</h2>
+      </div>
+      <div class="types-grid">
+        <div class="type-box"><span class="type-icon">📝</span><b>String</b><small>Teks: <code>"Halo"</code></small></div>
+        <div class="type-box"><span class="type-icon">🔢</span><b>Integer</b><small>Bilangan bulat: <code>25</code></small></div>
+        <div class="type-box"><span class="type-icon">🔹</span><b>Float</b><small>Desimal: <code>3.14</code></small></div>
+        <div class="type-box"><span class="type-icon">✓</span><b>Boolean</b><small><code>true</code> / <code>false</code></small></div>
+        <div class="type-box"><span class="type-icon">📦</span><b>Array</b><small>Kumpulan data</small></div>
+        <div class="type-box"><span class="type-icon">🧩</span><b>Object</b><small>Dari class</small></div>
+        <div class="type-box"><span class="type-icon">∅</span><b>NULL</b><small>Tidak ada nilai</small></div>
+        <div class="type-box"><span class="type-icon">📡</span><b>Resource</b><small>Koneksi (DB, file)</small></div>
+      </div>
+      <div class="code-card mt">
+        <div class="code-head">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="code-file">tipe_data.php</span>
+        </div>
+<pre><code><span class="c-var">$nama</span>    = <span class="c-str">"Andi"</span>;        <span class="c-cmt">// String</span>
+<span class="c-var">$umur</span>    = <span class="c-num">20</span>;             <span class="c-cmt">// Integer</span>
+<span class="c-var">$tinggi</span>  = <span class="c-num">170.5</span>;          <span class="c-cmt">// Float</span>
+<span class="c-var">$aktif</span>   = <span class="c-key">true</span>;           <span class="c-cmt">// Boolean</span>
+<span class="c-var">$hobi</span>    = [<span class="c-str">"Coding"</span>, <span class="c-str">"Baca"</span>]; <span class="c-cmt">// Array</span>
+<span class="c-var">$alamat</span>  = <span class="c-key">null</span>;           <span class="c-cmt">// NULL</span>
+
+<span class="c-key">echo</span> <span class="c-fn">gettype</span>(<span class="c-var">$umur</span>); <span class="c-cmt">// integer</span></code></pre>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 9: OPERATOR ============ -->
+    <section class="slide" data-slide="9">
+      <div class="slide-header">
+        <span class="slide-tag">08 • Operator</span>
+        <h2>Operator di PHP</h2>
+      </div>
+      <div class="operator-grid">
+        <div class="op-card">
+          <div class="op-title">🧮 Aritmatika</div>
+          <table class="op-table">
+            <tr><td><code>+</code></td><td>Penjumlahan</td></tr>
+            <tr><td><code>-</code></td><td>Pengurangan</td></tr>
+            <tr><td><code>*</code></td><td>Perkalian</td></tr>
+            <tr><td><code>/</code></td><td>Pembagian</td></tr>
+            <tr><td><code>%</code></td><td>Modulus (sisa bagi)</td></tr>
+          </table>
+        </div>
+        <div class="op-card">
+          <div class="op-title">⚖️ Perbandingan</div>
+          <table class="op-table">
+            <tr><td><code>==</code></td><td>Sama (nilai)</td></tr>
+            <tr><td><code>===</code></td><td>Sama (nilai + tipe)</td></tr>
+            <tr><td><code>!=</code></td><td>Tidak sama</td></tr>
+            <tr><td><code>&gt;</code></td><td>Lebih besar</td></tr>
+            <tr><td><code>&lt;</code></td><td>Lebih kecil</td></tr>
+          </table>
+        </div>
+        <div class="op-card">
+          <div class="op-title">🔗 Logika</div>
+          <table class="op-table">
+            <tr><td><code>&amp;&amp;</code> / <code>and</code></td><td>DAN</td></tr>
+            <tr><td><code>||</code> / <code>or</code></td><td>ATAU</td></tr>
+            <tr><td><code>!</code></td><td>NOT / Negasi</td></tr>
+          </table>
+        </div>
+        <div class="op-card">
+          <div class="op-title">📝 Penugasan &amp; String</div>
+          <table class="op-table">
+            <tr><td><code>=</code></td><td>Assign nilai</td></tr>
+            <tr><td><code>+=</code></td><td>Tambah &amp; assign</td></tr>
+            <tr><td><code>.</code></td><td>Gabung string</td></tr>
+            <tr><td><code>.=</code></td><td>Gabung &amp; assign</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 10: ARRAY ============ -->
+    <section class="slide" data-slide="10">
+      <div class="slide-header">
+        <span class="slide-tag">09 • Array</span>
+        <h2>Array: Wadah Banyak Data</h2>
+      </div>
+      <div class="two-col">
+        <div class="code-card">
+          <div class="code-head">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="code-file">array_indexed.php</span>
+          </div>
+<pre><code><span class="c-cmt">// Array Indexed (index otomatis 0,1,2..)</span>
+<span class="c-var">$buah</span> = [<span class="c-str">"Apel"</span>, <span class="c-str">"Jeruk"</span>, <span class="c-str">"Mangga"</span>];
+
+<span class="c-key">echo</span> <span class="c-var">$buah</span>[<span class="c-num">0</span>];  <span class="c-cmt">// Apel</span>
+<span class="c-key">echo</span> <span class="c-fn">count</span>(<span class="c-var">$buah</span>);  <span class="c-cmt">// 3</span></code></pre>
+        </div>
+        <div class="code-card">
+          <div class="code-head">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="code-file">array_assoc.php</span>
+          </div>
+<pre><code><span class="c-cmt">// Array Associative (pakai key)</span>
+<span class="c-var">$mhs</span> = [
+  <span class="c-str">"nama"</span>  =&gt; <span class="c-str">"Sari"</span>,
+  <span class="c-str">"nim"</span>   =&gt; <span class="c-str">"A12345"</span>,
+  <span class="c-str">"umur"</span>  =&gt; <span class="c-num">20</span>
+];
+
+<span class="c-key">echo</span> <span class="c-var">$mhs</span>[<span class="c-str">"nama"</span>]; <span class="c-cmt">// Sari</span></code></pre>
+        </div>
+      </div>
+      <div class="code-card mt">
+        <div class="code-head">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="code-file">looping_array.php</span>
+        </div>
+<pre><code><span class="c-key">foreach</span> (<span class="c-var">$buah</span> <span class="c-key">as</span> <span class="c-var">$item</span>) {
+  <span class="c-key">echo</span> <span class="c-str">"- </span><span class="c-var">$item</span><span class="c-str">&lt;br&gt;"</span>;
+}</code></pre>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 11: HTML + PHP ============ -->
+    <section class="slide" data-slide="11">
+      <div class="slide-header">
+        <span class="slide-tag">10 • Integrasi</span>
+        <h2>Menggabungkan Script HTML &amp; PHP</h2>
+      </div>
+      <p class="lead">PHP bisa <strong>disisipkan</strong> langsung di dalam HTML dengan tag <code>&lt;?php ?&gt;</code>.</p>
+      <div class="code-card">
+        <div class="code-head">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="code-file">profil.php</span>
+        </div>
+<pre><code><span class="c-tag">&lt;!DOCTYPE html&gt;</span>
+<span class="c-tag">&lt;html&gt;</span>
+<span class="c-tag">&lt;body&gt;</span>
+  <span class="c-tag">&lt;h1&gt;</span>Profil Mahasiswa<span class="c-tag">&lt;/h1&gt;</span>
+
+  <span class="c-tag">&lt;?php</span>
+    <span class="c-var">$nama</span> = <span class="c-str">"Budi Santoso"</span>;
+    <span class="c-var">$nim</span>  = <span class="c-str">"A12.2024.001"</span>;
+  <span class="c-tag">?&gt;</span>
+
+  <span class="c-tag">&lt;p&gt;</span>Nama: <span class="c-tag">&lt;?= </span><span class="c-var">$nama</span> <span class="c-tag">?&gt;</span><span class="c-tag">&lt;/p&gt;</span>
+  <span class="c-tag">&lt;p&gt;</span>NIM : <span class="c-tag">&lt;?= </span><span class="c-var">$nim</span>  <span class="c-tag">?&gt;</span><span class="c-tag">&lt;/p&gt;</span>
+<span class="c-tag">&lt;/body&gt;</span>
+<span class="c-tag">&lt;/html&gt;</span></code></pre>
+      </div>
+      <div class="tip-box">
+        <span class="tip-icon">💡</span>
+        <div><code>&lt;?= $nama ?&gt;</code> adalah <b>shortcut</b> dari <code>&lt;?php echo $nama; ?&gt;</code></div>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 12: FUNCTION ============ -->
+    <section class="slide" data-slide="12">
+      <div class="slide-header">
+        <span class="slide-tag">11 • Function</span>
+        <h2>Function: Blok Kode yang Dapat Dipanggil Ulang</h2>
+      </div>
+      <div class="two-col">
+        <div>
+          <p class="lead">Function = <b>kumpulan kode</b> yang dibungkus, bisa dipanggil kapanpun.</p>
+          <ul class="rule-list">
+            <li>Dideklarasi dengan keyword <code>function</code></li>
+            <li>Bisa punya <b>parameter</b> (input)</li>
+            <li>Bisa <b>return</b> nilai (output)</li>
+            <li>Membuat kode <b>reusable</b> &amp; rapi</li>
+            <li>Ada banyak <b>built-in function</b>: <code>strlen()</code>, <code>strtolower()</code>, <code>filter_var()</code>, dll</li>
+          </ul>
+        </div>
+        <div class="code-card">
+          <div class="code-head">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="code-file">function.php</span>
+          </div>
+<pre><code><span class="c-cmt">// Deklarasi function</span>
+<span class="c-key">function</span> <span class="c-fn">sapa</span>(<span class="c-var">$nama</span>) {
+  <span class="c-key">return</span> <span class="c-str">"Halo, </span><span class="c-var">$nama</span><span class="c-str">!"</span>;
+}
+
+<span class="c-cmt">// Memanggil function</span>
+<span class="c-key">echo</span> <span class="c-fn">sapa</span>(<span class="c-str">"Sari"</span>);  <span class="c-cmt">// Halo, Sari!</span>
+<span class="c-key">echo</span> <span class="c-fn">sapa</span>(<span class="c-str">"Budi"</span>);  <span class="c-cmt">// Halo, Budi!</span>
+
+<span class="c-cmt">// Function dengan banyak parameter</span>
+<span class="c-key">function</span> <span class="c-fn">luasKotak</span>(<span class="c-var">$p</span>, <span class="c-var">$l</span>) {
+  <span class="c-key">return</span> <span class="c-var">$p</span> * <span class="c-var">$l</span>;
+}
+<span class="c-key">echo</span> <span class="c-fn">luasKotak</span>(<span class="c-num">5</span>, <span class="c-num">3</span>); <span class="c-cmt">// 15</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 13: METODE PEMBELAJARAN ============ -->
+    <section class="slide" data-slide="13">
+      <div class="slide-header">
+        <span class="slide-tag">12 • Metode</span>
+        <h2>Metode Pembelajaran</h2>
+      </div>
+      <div class="method-grid">
+        <div class="method-card">
+          <div class="method-icon">📚</div>
+          <div class="method-title">1. Materi (30%)</div>
+          <ul>
+            <li>Penjelasan konsep &amp; teori</li>
+            <li>Contoh sintaks</li>
+            <li>Diskusi &amp; tanya jawab</li>
+            <li>Demo kode oleh pengajar</li>
+          </ul>
+        </div>
+        <div class="method-card primary">
+          <div class="method-icon">🛠️</div>
+          <div class="method-title">2. Praktek (60%)</div>
+          <ul>
+            <li>Live coding bersama</li>
+            <li>Mengetik ulang contoh</li>
+            <li>Eksperimen di XAMPP</li>
+            <li>Latihan terpandu</li>
+          </ul>
+        </div>
+        <div class="method-card">
+          <div class="method-icon">📝</div>
+          <div class="method-title">3. Tugas (10%)</div>
+          <ul>
+            <li>Kerjakan mandiri di rumah</li>
+            <li>Membuat function validasi email</li>
+            <li>Dikumpulkan di pertemuan berikut</li>
+            <li>Dinilai &amp; dibahas bersama</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 14: SESI PRAKTEK ============ -->
+    <section class="slide" data-slide="14">
+      <div class="slide-header">
+        <span class="slide-tag">13 • Praktek Langsung</span>
+        <h2>Sesi Praktek: 4 Latihan Terpandu</h2>
+      </div>
+      <div class="practice-grid">
+        <div class="practice-card">
+          <div class="practice-head"><span class="practice-num">L1</span>Hello World</div>
+          <pre><code><span class="c-tag">&lt;?php</span>
+<span class="c-key">echo</span> <span class="c-str">"Halo Dunia!"</span>;
+<span class="c-tag">?&gt;</span></code></pre>
+          <div class="practice-goal">🎯 Pastikan XAMPP jalan</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-head"><span class="practice-num">L2</span>Variable &amp; Operator</div>
+          <pre><code><span class="c-var">$a</span> = <span class="c-num">10</span>; <span class="c-var">$b</span> = <span class="c-num">3</span>;
+<span class="c-key">echo</span> <span class="c-var">$a</span> + <span class="c-var">$b</span>;
+<span class="c-key">echo</span> <span class="c-var">$a</span> % <span class="c-var">$b</span>;</code></pre>
+          <div class="practice-goal">🎯 Paham operator</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-head"><span class="practice-num">L3</span>Array &amp; Loop</div>
+          <pre><code><span class="c-var">$nilai</span> = [<span class="c-num">80</span>,<span class="c-num">90</span>,<span class="c-num">75</span>];
+<span class="c-key">foreach</span>(<span class="c-var">$nilai</span> <span class="c-key">as</span> <span class="c-var">$n</span>)
+  <span class="c-key">echo</span> <span class="c-var">$n</span>.<span class="c-str">"&lt;br&gt;"</span>;</code></pre>
+          <div class="practice-goal">🎯 Kuasai foreach</div>
+        </div>
+        <div class="practice-card highlight-practice">
+          <div class="practice-head"><span class="practice-num">L4</span>Function Sederhana</div>
+          <pre><code><span class="c-key">function</span> <span class="c-fn">luas</span>(<span class="c-var">$p</span>,<span class="c-var">$l</span>){
+  <span class="c-key">return</span> <span class="c-var">$p</span>*<span class="c-var">$l</span>;
+}
+<span class="c-key">echo</span> <span class="c-fn">luas</span>(<span class="c-num">4</span>,<span class="c-num">5</span>);</code></pre>
+          <div class="practice-goal">🎯 Siap untuk tugas!</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 15: TUGAS ============ -->
+    <section class="slide slide-task" data-slide="15">
+      <div class="slide-header">
+        <span class="slide-tag tag-red">14 • TUGAS</span>
+        <h2>📝 Tugas: Function Validasi Email</h2>
+      </div>
+      <div class="task-box">
+        <div class="task-label">DESKRIPSI</div>
+        <p>Buatlah sebuah <b>function</b> bernama <code>validasiEmail($email)</code> yang mengembalikan
+          <code>true</code> jika email valid, dan <code>false</code> jika tidak valid.</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <div class="task-label">KRITERIA EMAIL VALID</div>
+          <ul class="rule-list">
+            <li>Mengandung tanda <code>@</code></li>
+            <li>Ada <b>domain</b> setelah <code>@</code> (mis. <code>gmail.com</code>)</li>
+            <li>Ada titik <code>.</code> di bagian domain</li>
+            <li>Tidak boleh kosong</li>
+            <li><b>Bonus:</b> gunakan <code>filter_var()</code> built-in PHP</li>
+          </ul>
+          <div class="task-label mt">PENGUMPULAN</div>
+          <ul class="rule-list">
+            <li>File: <code>validasi_email.php</code></li>
+            <li>Kumpulkan di pertemuan berikutnya</li>
+            <li>Siap didemokan di depan kelas</li>
+          </ul>
+        </div>
+        <div class="code-card">
+          <div class="code-head">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="code-file">kerangka_tugas.php</span>
+          </div>
+<pre><code><span class="c-tag">&lt;?php</span>
+<span class="c-key">function</span> <span class="c-fn">validasiEmail</span>(<span class="c-var">$email</span>) {
+  <span class="c-cmt">// TODO: isi logika di sini</span>
+  <span class="c-cmt">// return true / false</span>
+}
+
+<span class="c-cmt">// Uji dengan minimal 3 contoh:</span>
+<span class="c-fn">var_dump</span>(<span class="c-fn">validasiEmail</span>(<span class="c-str">"budi@mail.com"</span>));
+<span class="c-fn">var_dump</span>(<span class="c-fn">validasiEmail</span>(<span class="c-str">"salah-email"</span>));
+<span class="c-fn">var_dump</span>(<span class="c-fn">validasiEmail</span>(<span class="c-str">""</span>));
+<span class="c-tag">?&gt;</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 16: RINGKASAN ============ -->
+    <section class="slide" data-slide="16">
+      <div class="slide-header">
+        <span class="slide-tag">15 • Ringkasan</span>
+        <h2>Yang Sudah Kita Pelajari Hari Ini</h2>
+      </div>
+      <div class="summary-grid">
+        <div class="summary-item"><span class="sum-check">✓</span>Aturan penulisan script PHP</div>
+        <div class="summary-item"><span class="sum-check">✓</span>Setup &amp; jalankan file PHP via XAMPP</div>
+        <div class="summary-item"><span class="sum-check">✓</span>Komentar (<code>//</code>, <code>#</code>, <code>/* */</code>)</div>
+        <div class="summary-item"><span class="sum-check">✓</span>Variable &amp; aturan penamaan</div>
+        <div class="summary-item"><span class="sum-check">✓</span>Tipe data: string, int, float, bool, array, null</div>
+        <div class="summary-item"><span class="sum-check">✓</span>Operator: aritmatika, perbandingan, logika</div>
+        <div class="summary-item"><span class="sum-check">✓</span>Array indexed &amp; associative</div>
+        <div class="summary-item"><span class="sum-check">✓</span>Menggabungkan HTML + PHP</div>
+        <div class="summary-item highlight-sum"><span class="sum-check">✓</span>Function: parameter &amp; return value</div>
+      </div>
+      <div class="closing-target">
+        <b>Selanjutnya:</b> Kerjakan tugas validasi email, dan kita bahas bersama di pertemuan berikutnya 💪
+      </div>
+    </section>
+
+    <!-- ============ SLIDE 17: TERIMA KASIH ============ -->
+    <section class="slide slide-thanks" data-slide="17">
+      <div class="cover-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+      </div>
+      <div class="thanks-content">
+        <div class="thanks-emoji">🙌</div>
+        <h1>Terima Kasih!</h1>
+        <p>Sekarang sesi <strong>tanya jawab</strong> — jangan sungkan bertanya, karena tidak ada pertanyaan yang bodoh, yang ada hanya rasa ingin tahu yang besar.</p>
+        <div class="qa-badges">
+          <span class="qa-badge">❓ Q&amp;A</span>
+          <span class="qa-badge">💬 Diskusi</span>
+          <span class="qa-badge">🚀 Semangat Ngoding!</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Navigation -->
+  <div class="nav-controls">
+    <button class="nav-btn" id="prev" aria-label="Sebelumnya">‹</button>
+    <button class="nav-btn" id="next" aria-label="Berikutnya">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
